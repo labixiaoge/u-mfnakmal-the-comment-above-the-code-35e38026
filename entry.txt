@@ -1,0 +1,1 @@
+This function retries forever with no backoff: on a bad day it has DDoS'd us harder than any attacker ever has.
